@@ -1,0 +1,11 @@
+.container {
+  display: flex;
+  gap: 10px;        /* space between columns */
+}
+
+.box {
+  flex: 1;          /* each column takes equal width */
+  background: #1b48a0;
+  padding: 20px;
+   
+}
